@@ -45,6 +45,6 @@ You can look the Moria toolbox for structure exemple, it look like :
         "type": "world_baggle_drop"
                     }]
 }]
-````
+```
 
 The "name" is the section name and "blocks" its content. Each blocks are represent by their "type". The type of the forward block is "move_forward".
