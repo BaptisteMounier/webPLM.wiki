@@ -1,7 +1,8 @@
 # How to create a Blockly toolbox for an exercise
 The toolbox need a json file at the same place as _nameExercise_Entity.blockly (\src\lessons\welcome\summative of the generated .jar of PLM core).
 You can look the Moria toolbox for structure exemple, it look like :
-[{
+
+`[{
     "name": "Buggle",
     "blocks": [{
         "type": "buggle_facingWall"
@@ -42,6 +43,6 @@ You can look the Moria toolbox for structure exemple, it look like :
                     }, {
         "type": "world_baggle_drop"
                     }]
-}] 
+}]` 
 
 The "name" is the section name and "blocks" its content. Each blocks are represent by their "type". The type of the forward block is "move_forward".
